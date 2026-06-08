@@ -1,0 +1,4 @@
+Plagiarism Score: 33.33333333333333%
+
+Matched Sentences:
+data structures are important in computer science
